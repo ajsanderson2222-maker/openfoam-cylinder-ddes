@@ -105,6 +105,9 @@ ax.plot(t, Cd, color=BLUE, lw=0.8, alpha=0.7, label="Cd(t)")
 ax.axhline(np.mean(Cd[half:]), color=RED, lw=1.2, ls="--",
            label=f"⟨Cd⟩ = {np.mean(Cd[half:]):.3f}")
 ax.set_xlabel("t  [s]", fontsize=8); ax.set_ylabel("Cd", fontsize=8)
+_cd_lo = np.percentile(Cd[half:], 1);  _cd_hi = np.percentile(Cd[half:], 99)
+_cd_pad = 0.3 * (_cd_hi - _cd_lo)
+ax.set_ylim(_cd_lo - _cd_pad, _cd_hi + _cd_pad)
 ax.legend(fontsize=8)
 
 # 1b. Cl vs time
@@ -130,6 +133,11 @@ ax = axes[1, 1]; sa(ax, "Wake pressure p/ρ at 3D and 5D downstream")
 ax.plot(t_probe, p3D, color=BLUE,   lw=0.8, alpha=0.8, label="x = 3D")
 ax.plot(t_probe, p5D, color=GREEN,  lw=0.8, alpha=0.8, label="x = 5D")
 ax.set_xlabel("t  [s]", fontsize=8); ax.set_ylabel("p/ρ  [m²/s²]", fontsize=8)
+_hp = len(p3D) // 2
+_p_all = np.concatenate([p3D[_hp:], p5D[_hp:]])
+_p_lo = np.percentile(_p_all, 1);  _p_hi = np.percentile(_p_all, 99)
+_p_pad = 0.3 * (_p_hi - _p_lo)
+ax.set_ylim(_p_lo - _p_pad, _p_hi + _p_pad)
 ax.legend(fontsize=8)
 
 # 1e. Wake Ux at 3D
