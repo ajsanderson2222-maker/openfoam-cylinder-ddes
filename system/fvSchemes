@@ -16,7 +16,7 @@ FoamFile
 ddtSchemes
 {
     // For transient, replace steadyState, e.g. with Euler
-    default         steadyState;
+    default         Euler;
 }
 
 gradSchemes

@@ -15,7 +15,7 @@ Description
 #includeEtc "caseDicts/functions/forces/forcesIncompressible.cfg"
 
 patches     (cylinder);
-rhoInf      1.225;
+rhoInf      1000;
 CofR        (0 0 0);
 pitchAxis   (0 1 0);
 

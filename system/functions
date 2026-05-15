@@ -14,16 +14,60 @@ FoamFile
 }
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
+// Lift and drag forces on the cylinder wall
 #includeFunc forcesIncompressible
+
+// Cl and Cd coefficients (non-dimensionalised by 0.5*rho*U^2*A)
 #includeFunc forceCoeffsIncompressible
+
+// Pressure residual — convergence check
 #includeFunc residuals(name=residuals, p)
-#includeFunc streamlinesLine
-(
-    name=streamlines,
-    start=(0.001 -0.002 0),
-    end=(0.001 0.002 0),
-    nPoints=40,
-    U
-)
+
+// Vorticity field (omega = curl(U)) — written to time directories for animation
+vorticity
+{
+    type            vorticity;
+    libs            ("libfieldFunctionObjects.so");
+    writeControl    timeStep;
+    writeInterval   10;
+}
+
+// Q-criterion — identifies vortex cores (Q > 0 where rotation dominates strain)
+Q
+{
+    type            Q;
+    libs            ("libfieldFunctionObjects.so");
+    writeControl    timeStep;
+    writeInterval   10;
+}
+
+// Pressure coefficient Cp on the cylinder surface
+Cp
+{
+    type            surfaceFieldValue;
+    libs            ("libfieldFunctionObjects.so");
+    writeControl    timeStep;
+    writeInterval   10;
+    log             yes;
+    writeFields     false;
+    patch           wall;
+    operation       areaAverage;
+    fields          (p);
+}
+
+// Probe point directly behind the cylinder for Cl/Cd time-series FFT
+wakeProbe
+{
+    type            probes;
+    libs            ("libsampling.so");
+    writeControl    timeStep;
+    writeInterval   1;
+    probeLocations
+    (
+        (0.003 0.0 0.0)    // 3D downstream (x = 3D)
+        (0.005 0.0 0.0)    // 5D downstream
+    );
+    fields          (U p);
+}
 
 // ************************************************************************* //
