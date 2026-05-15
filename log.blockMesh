@@ -1,0 +1,242 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-441953dfbb42
+Exec   : blockMesh
+Date   : May 15 2026
+Time   : 10:32:16
+Host   : "B3D-adscfd01"
+PID    : 2328972
+I/O    : uncollated
+Case   : /home/ads-user/openfoam/openfoam-cylinder-ddes
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_ed819dc09d9d4de172d179a317407726370c3928/platforms/linux64GccDPInt32Opt/lib/libcodeStream_ed819dc09d9d4de172d179a317407726370c3928.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ed819dc09d9d4de172d179a317407726370c3928/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ed819dc09d9d4de172d179a317407726370c3928"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ed819dc09d9d4de172d179a317407726370c3928
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ed819dc09d9d4de172d179a317407726370c3928/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_ed819dc09d9d4de172d179a317407726370c3928.so
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_6146cff960410edab5f30c3a6f66c4186563ae10/platforms/linux64GccDPInt32Opt/lib/libcodeStream_6146cff960410edab5f30c3a6f66c4186563ae10.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6146cff960410edab5f30c3a6f66c4186563ae10/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6146cff960410edab5f30c3a6f66c4186563ae10"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6146cff960410edab5f30c3a6f66c4186563ae10
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6146cff960410edab5f30c3a6f66c4186563ae10/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_6146cff960410edab5f30c3a6f66c4186563ae10.so
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_43e4758d5b4c507783852fee5cc64769b8006f8d/platforms/linux64GccDPInt32Opt/lib/libcodeStream_43e4758d5b4c507783852fee5cc64769b8006f8d.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_43e4758d5b4c507783852fee5cc64769b8006f8d/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_43e4758d5b4c507783852fee5cc64769b8006f8d"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_43e4758d5b4c507783852fee5cc64769b8006f8d
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_43e4758d5b4c507783852fee5cc64769b8006f8d/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_43e4758d5b4c507783852fee5cc64769b8006f8d.so
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875/platforms/linux64GccDPInt32Opt/lib/libcodeStream_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_6e6e02ca9ec49b6533a2ea45b7d54454d6d92875.so
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_12cddd9cac1140abd920a98234ae46870a894562/platforms/linux64GccDPInt32Opt/lib/libcodeStream_12cddd9cac1140abd920a98234ae46870a894562.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_12cddd9cac1140abd920a98234ae46870a894562/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_12cddd9cac1140abd920a98234ae46870a894562"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_12cddd9cac1140abd920a98234ae46870a894562
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_12cddd9cac1140abd920a98234ae46870a894562/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_12cddd9cac1140abd920a98234ae46870a894562.so
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_cfcae848e395fd280fef348c5e133ac86da13971/platforms/linux64GccDPInt32Opt/lib/libcodeStream_cfcae848e395fd280fef348c5e133ac86da13971.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_cfcae848e395fd280fef348c5e133ac86da13971/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_cfcae848e395fd280fef348c5e133ac86da13971"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_cfcae848e395fd280fef348c5e133ac86da13971
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_cfcae848e395fd280fef348c5e133ac86da13971/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_cfcae848e395fd280fef348c5e133ac86da13971.so
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_fafd230643a4e3720a46bb5d075ea498de35fe8c/platforms/linux64GccDPInt32Opt/lib/libcodeStream_fafd230643a4e3720a46bb5d075ea498de35fe8c.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_fafd230643a4e3720a46bb5d075ea498de35fe8c/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_fafd230643a4e3720a46bb5d075ea498de35fe8c"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_fafd230643a4e3720a46bb5d075ea498de35fe8c
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_fafd230643a4e3720a46bb5d075ea498de35fe8c/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_fafd230643a4e3720a46bb5d075ea498de35fe8c.so
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_a131061b3375202f0a84d508ce4c60e00ea83faf/platforms/linux64GccDPInt32Opt/lib/libcodeStream_a131061b3375202f0a84d508ce4c60e00ea83faf.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_a131061b3375202f0a84d508ce4c60e00ea83faf/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_a131061b3375202f0a84d508ce4c60e00ea83faf"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_a131061b3375202f0a84d508ce4c60e00ea83faf
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_a131061b3375202f0a84d508ce4c60e00ea83faf/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_a131061b3375202f0a84d508ce4c60e00ea83faf.so
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_abfa0e374d753026b52442104a677bfdd13742f4/platforms/linux64GccDPInt32Opt/lib/libcodeStream_abfa0e374d753026b52442104a677bfdd13742f4.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_abfa0e374d753026b52442104a677bfdd13742f4/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_abfa0e374d753026b52442104a677bfdd13742f4"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_abfa0e374d753026b52442104a677bfdd13742f4
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_abfa0e374d753026b52442104a677bfdd13742f4/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_abfa0e374d753026b52442104a677bfdd13742f4.so
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_b5a4b66399465b976832d240d7d34f59c5f47d2f/platforms/linux64GccDPInt32Opt/lib/libcodeStream_b5a4b66399465b976832d240d7d34f59c5f47d2f.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_b5a4b66399465b976832d240d7d34f59c5f47d2f/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_b5a4b66399465b976832d240d7d34f59c5f47d2f"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_b5a4b66399465b976832d240d7d34f59c5f47d2f
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_b5a4b66399465b976832d240d7d34f59c5f47d2f/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_b5a4b66399465b976832d240d7d34f59c5f47d2f.so
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c/platforms/linux64GccDPInt32Opt/lib/libcodeStream_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_6f798369793b0b2ca6ca9a8ca5cd9c5d29ce362c.so
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_ae85213623938060924aa1120e9b2b943d3cc4c5/platforms/linux64GccDPInt32Opt/lib/libcodeStream_ae85213623938060924aa1120e9b2b943d3cc4c5.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ae85213623938060924aa1120e9b2b943d3cc4c5/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ae85213623938060924aa1120e9b2b943d3cc4c5"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ae85213623938060924aa1120e9b2b943d3cc4c5
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_ae85213623938060924aa1120e9b2b943d3cc4c5/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_ae85213623938060924aa1120e9b2b943d3cc4c5.so
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Creating new library in "dynamicCode/_d0950c4e7f8e9237afe8617b7d8fbfaede134cde/platforms/linux64GccDPInt32Opt/lib/libcodeStream_d0950c4e7f8e9237afe8617b7d8fbfaede134cde.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d0950c4e7f8e9237afe8617b7d8fbfaede134cde/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d0950c4e7f8e9237afe8617b7d8fbfaede134cde"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d0950c4e7f8e9237afe8617b7d8fbfaede134cde
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d0950c4e7f8e9237afe8617b7d8fbfaede134cde/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_d0950c4e7f8e9237afe8617b7d8fbfaede134cde.so
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Basic statistics
+    Number of internal faces : 8
+    Number of boundary faces : 26
+    Number of defined boundary faces : 26
+    Number of undefined boundary faces : 0
+
+Checking topology
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 3.5841678e-07 .. 0.00035841678
+        j : 1.3595644e-05 .. 2.7188775e-05 1.360539e-05 .. 2.7208265e-05 1.3595644e-05 .. 2.7188775e-05 1.360539e-05 .. 2.7208265e-05 
+        k : 0.001
+    Block 1 cell size :
+        i : 3.5841678e-07 .. 0.00035841678
+        j : 3.0203028e-05 .. 3.0203028e-05 3.0224678e-05 .. 3.0224678e-05 3.0203028e-05 .. 3.0203028e-05 3.0224678e-05 .. 3.0224678e-05 
+        k : 0.001
+    Block 2 cell size :
+        i : 0.00038101398 .. 0.00099063635 0.00037993174 .. 0.00099297453 0.00038101398 .. 0.00099063635 0.00037993174 .. 0.00099297453 
+        j : 0.00010876515 .. 0.0002175102 0.00011415727 .. 0.00021565725 0.00010876515 .. 0.0002175102 0.00011415727 .. 0.00021565725 
+        k : 0.001
+    Block 3 cell size :
+        i : 0.0011346813 .. 0.0068080877
+        j : 0.00025966568 .. 0.00051933135
+        k : 0.001
+    Block 4 cell size :
+        i : 0.00047525607 .. 0.023762804
+        j : 0.00024162422 .. 0.00024162422 0.00027033257 .. 0.00027033257 0.00024162422 .. 0.00024162422 0.00027033257 .. 0.00027033257 
+        k : 0.001
+    Block 5 cell size :
+        i : 0.00054837893 .. 0.0014257441 0.00054742715 .. 0.0014245666 0.00054837893 .. 0.0014257441 0.00054742715 .. 0.0014245666 
+        j : 0.00047525607 .. 0.023762804 0.00047345067 .. 0.023672534 0.00047525607 .. 0.023762804 0.00047345067 .. 0.023672534 
+        k : 0.001
+    Block 6 cell size :
+        i : 0.0011346813 .. 0.0068080877
+        j : 0.00042079965 .. 0.021039982
+        k : 0.001
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-0.1 -5.9891455e-18 -0.0005) (0.1 0.1 0.0005)
+  nPoints: 15254
+  nCells: 7430
+  nFaces: 29916
+  nInternalFaces: 14664
+----------------
+Patches
+----------------
+  patch 0 (start: 14664 size: 76) name: inlet
+  patch 1 (start: 14740 size: 55) name: outlet
+  patch 2 (start: 14795 size: 66) name: cylinder
+  patch 3 (start: 14861 size: 15055) name: frontAndBack
+
+End
+

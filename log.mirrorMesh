@@ -1,0 +1,99 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-441953dfbb42
+Exec   : mirrorMesh
+Date   : May 15 2026
+Time   : 10:32:22
+Host   : "B3D-adscfd01"
+PID    : 2331443
+I/O    : uncollated
+Case   : /home/ads-user/openfoam/openfoam-cylinder-ddes
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/../system/blockMeshDict"
+Reading "mirrorMeshDict"
+
+Expanding #calc at line 24 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/mirrorMeshDict"
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Creating new library in "dynamicCode/_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5/platforms/linux64GccDPInt32Opt/lib/libcodeStream_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5.so"
+"/opt/openfoam13/etc/codeTemplates/dynamicCode/codeStreamTemplate.C" "/home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5/codeStreamTemplate.C"
+Invoking "wmake -s libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5"
+wmake libso /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5
+    ln: ./lnInclude
+    wmkdep: codeStreamTemplate.C
+    Ctoo: codeStreamTemplate.C
+    ld: /home/ads-user/openfoam/openfoam-cylinder-ddes/dynamicCode/_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5/../platforms/linux64GccDPInt32Opt/lib/libcodeStream_d1c4b8aa15e0e91f5b113cfcda4118dbfbd2d6f5.so
+Expanding #calc at line 25 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 29 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 32 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 35 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 36 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 42 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 82 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 83 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 84 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 86 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 88 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 89 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 116 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Expanding #calc at line 117 in file "/home/ads-user/openfoam/openfoam-cylinder-ddes/system/blockMeshDict"
+Mirroring points. Old points: 15254 New points: 30114
+Mirroring faces. Old faces: 29916 New faces: 59637
+Mirroring patches. Old patches: 4 New patches: 4
+Mirroring cells.  Old cells: 7430 New cells: 14860
+Mirroring cell shapes.
+
+Creating new mesh
+Writing mirrored mesh
+End
