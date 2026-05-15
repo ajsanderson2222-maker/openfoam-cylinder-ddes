@@ -87,17 +87,6 @@ for ax, img, title in [
         spine.set_color("#cbd5e1")
         spine.set_linewidth(0.8)
 
-# patch legend as a small inset in top-left panel
-legend_items = [
-    (C_INLET,  "Inlet"),
-    (C_OUTLET, "Outlet"),
-    (C_CYL,    "Cylinder wall"),
-    (C_MESH,   "Internal mesh"),
-]
-handles = [plt.Rectangle((0,0),1,1, fc=c, ec="#555", lw=0.6) for c, _ in legend_items]
-labels  = [l for _, l in legend_items]
-ax_iso.legend(handles, labels, loc="lower right", fontsize=9,
-              framealpha=0.9, edgecolor="#cbd5e1", fancybox=True)
 
 fig.suptitle("Cylinder in Cross-flow  ·  DDES at Re = 3 900  ·  OpenFOAM 13",
              fontsize=15, fontweight="bold", color="#0f172a", y=0.995)
