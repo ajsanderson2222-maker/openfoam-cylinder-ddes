@@ -1,0 +1,26 @@
+# OpenFOAM time directories
+[0-9]*/
+[0-9].[0-9]*/
+
+# Processor decomposition
+processor*/
+
+# VTK and postProcessing output
+VTK/
+postProcessing/
+
+# OpenFOAM dynamic code
+dynamicCode/
+
+# Python venv
+.venv/
+
+# Claude memory
+.claude/
+
+# Log files
+*.log
+log.*
+
+# OS
+.DS_Store
