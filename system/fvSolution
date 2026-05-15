@@ -29,7 +29,7 @@ solvers
         relTol         0;
     }
 
-    "(U|k|omega|e|h)"
+    "(U|k|omega|nuTilda|e|h)"
     {
         solver          smoothSolver;
         smoother        symGaussSeidel;
@@ -37,7 +37,7 @@ solvers
         relTol          0.1;
     }
 
-    "(U|k|omega|e|h)Final"
+    "(U|k|omega|nuTilda|e|h)Final"
     {
         $U;
         relTol          0;
