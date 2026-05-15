@@ -1,0 +1,48 @@
+{
+  "patches": {
+    "inlet": {
+      "description": "Left face of domain",
+      "U":   "fixedValue  (1.0, 0, 0) m/s",
+      "p":   "zeroGradient",
+      "k":   "fixedValue  1e-5 m2/s2",
+      "omega": "fixedValue",
+      "nuTilda": "fixedValue  0"
+    },
+    "outlet": {
+      "description": "Right face of domain",
+      "U":   "zeroGradient",
+      "p":   "zeroGradient",
+      "k":   "inletOutlet",
+      "omega": "inletOutlet",
+      "nuTilda": "inletOutlet"
+    },
+    "cylinder": {
+      "description": "Cylinder surface — no-slip wall",
+      "U":   "noSlip",
+      "p":   "fixedFluxExtrapolatedPressure",
+      "k":   "kqRWallFunction",
+      "omega": "omegaWallFunction",
+      "nuTilda": "nutUSpaldingWallFunction"
+    },
+    "top_bottom": {
+      "description": "Upper and lower domain walls",
+      "U":   "noSlip",
+      "p":   "zeroGradient",
+      "k":   "kqRWallFunction",
+      "omega": "omegaWallFunction"
+    },
+    "frontAndBack": {
+      "description": "Front/back faces — empty (2D extruded)",
+      "all": "empty"
+    }
+  },
+  "flow": {
+    "Re": 3900,
+    "D_m": 0.001,
+    "U_inf_ms": 1.0,
+    "nu_m2s": 2.564e-7,
+    "rho_kgm3": 1000,
+    "St_expected": 0.21,
+    "f_shed_Hz_est": 210
+  }
+}

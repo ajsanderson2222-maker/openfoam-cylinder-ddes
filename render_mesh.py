@@ -1,9 +1,7 @@
 import pyvista as pv
-import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import matplotlib.patches as mpatches
 import os
 
 case_dir = "/home/ads-user/openfoam/openfoam-cylinder-ddes"
@@ -19,156 +17,87 @@ C_EDGE   = "#2c5f7a"
 C_CYL    = "#c0392b"
 C_INLET  = "#27ae60"
 C_OUTLET = "#e67e22"
-C_EMPTY  = "#9b59b6"
 
 slice_z = internal.slice(normal="z", origin=(0, 0, 0))
 
-def render(cam, size, bg="white"):
-    pl = pv.Plotter(off_screen=True, window_size=size)
-    pl.set_background(bg)
-    pl.add_mesh(slice_z,  color=C_MESH,   show_edges=True,  edge_color=C_EDGE,   line_width=0.5, opacity=0.95)
-    pl.add_mesh(cyl,      color=C_CYL,    show_edges=True,  edge_color="#7b241c", line_width=0.8)
-    pl.add_mesh(inlet_p,  color=C_INLET,  show_edges=False)
-    pl.add_mesh(outlet_p, color=C_OUTLET, show_edges=False)
-    pl.camera_position = cam
-    pl.reset_camera()
-    img = pl.screenshot(None, return_img=True)
-    pl.close()
-    return img
+# ── panel 1: isometric full domain ──────────────────────────────────────────
+pl1 = pv.Plotter(off_screen=True, window_size=[1600, 1100])
+pl1.set_background("white")
+pl1.add_mesh(slice_z,  color=C_MESH,   show_edges=True, edge_color=C_EDGE,   line_width=0.4)
+pl1.add_mesh(cyl,      color=C_CYL,    show_edges=True, edge_color="#7b241c", line_width=0.8)
+pl1.add_mesh(inlet_p,  color=C_INLET,  show_edges=False)
+pl1.add_mesh(outlet_p, color=C_OUTLET, show_edges=False)
+pl1.add_axes()
+pl1.camera_position = [(-0.06, -0.20, 0.15), (0.02, 0, 0), (0, 0, 1)]
+pl1.reset_camera()
+img_iso = pl1.screenshot(None, return_img=True)
+pl1.close()
 
-def render_closeup(size):
-    pl = pv.Plotter(off_screen=True, window_size=size)
-    pl.set_background("white")
-    pl.add_mesh(slice_z, color=C_MESH,  show_edges=True, edge_color=C_EDGE,   line_width=0.8)
-    pl.add_mesh(cyl,     color=C_CYL,   show_edges=True, edge_color="#7b241c", line_width=1.2)
-    pl.camera_position = [(0, 0, 0.008), (0, 0, 0), (0, 1, 0)]
-    pl.reset_camera()
-    img = pl.screenshot(None, return_img=True)
-    pl.close()
-    return img
+# ── panel 2: plan view full domain ──────────────────────────────────────────
+pl2 = pv.Plotter(off_screen=True, window_size=[2000, 900])
+pl2.set_background("white")
+pl2.add_mesh(slice_z,  color=C_MESH,   show_edges=True, edge_color=C_EDGE,   line_width=0.4)
+pl2.add_mesh(cyl,      color=C_CYL,    show_edges=True, edge_color="#7b241c", line_width=0.8)
+pl2.add_mesh(inlet_p,  color=C_INLET,  show_edges=False)
+pl2.add_mesh(outlet_p, color=C_OUTLET, show_edges=False)
+pl2.view_xy()
+pl2.reset_camera()
+img_top = pl2.screenshot(None, return_img=True)
+pl2.close()
 
-img_iso  = render([(-0.06, -0.20, 0.15), (0.02, 0, 0), (0, 0, 1)], [1600, 1100])
-img_top  = render([(0, 0, 0.25), (0, 0, 0), (0, 1, 0)],             [2000, 900])
-img_cz   = render_closeup([1000, 1000])
+# ── panel 3: true close-up — clip mesh to 5D box around cylinder ────────────
+D = 0.001
+clip_r = 4.5 * D   # ±4.5D window
+near_mesh = slice_z.clip_box(
+    bounds=(-clip_r, clip_r, -clip_r, clip_r, -1, 1),
+    invert=False
+)
+near_cyl = cyl.clip_box(
+    bounds=(-clip_r, clip_r, -clip_r, clip_r, -1, 1),
+    invert=False
+)
 
-# ── figure ───────────────────────────────────────────────────────────────────
-fig = plt.figure(figsize=(26, 18))
+pl3 = pv.Plotter(off_screen=True, window_size=[1200, 1200])
+pl3.set_background("white")
+pl3.add_mesh(near_mesh, color=C_MESH, show_edges=True, edge_color=C_EDGE,   line_width=1.0)
+pl3.add_mesh(near_cyl,  color=C_CYL,  show_edges=True, edge_color="#7b241c", line_width=1.5)
+pl3.view_xy()
+pl3.reset_camera()
+img_cz = pl3.screenshot(None, return_img=True)
+pl3.close()
+
+# ── compose figure ───────────────────────────────────────────────────────────
+fig = plt.figure(figsize=(22, 16))
 fig.patch.set_facecolor("#f0f4f8")
 
-# Panel positions: [left, bottom, width, height]
-ax_iso = fig.add_axes([0.00, 0.42, 0.44, 0.55])
-ax_cz  = fig.add_axes([0.44, 0.42, 0.30, 0.55])
-ax_top = fig.add_axes([0.00, 0.00, 0.74, 0.40])
-ax_leg = fig.add_axes([0.75, 0.00, 0.25, 0.97])
+ax_iso = fig.add_axes([0.00, 0.50, 0.50, 0.48])
+ax_cz  = fig.add_axes([0.51, 0.50, 0.48, 0.48])
+ax_top = fig.add_axes([0.00, 0.00, 1.00, 0.48])
 
 for ax, img, title in [
-    (ax_iso, img_iso, "Isometric — full domain, cell structure & patches"),
-    (ax_cz,  img_cz,  "Close-up — near-wall O-grid resolution"),
+    (ax_iso, img_iso, "Isometric — full domain with boundary patches"),
+    (ax_cz,  img_cz,  f"Close-up — O-grid within ±{int(clip_r/D)}D of cylinder centre"),
     (ax_top, img_top, "Plan view (XY) — full computational domain"),
 ]:
     ax.imshow(img)
     ax.axis("off")
-    ax.set_title(title, fontsize=12, fontweight="bold", color="#1e293b", pad=6,
-                 fontfamily="sans-serif")
+    ax.set_title(title, fontsize=12, fontweight="bold", color="#1e293b", pad=6)
     for spine in ax.spines.values():
         spine.set_visible(True)
         spine.set_color("#cbd5e1")
+        spine.set_linewidth(0.8)
 
-# ── BC legend panel ───────────────────────────────────────────────────────────
-ax_leg.set_facecolor("white")
-ax_leg.axis("off")
-
-# Title
-ax_leg.text(0.5, 0.985, "Boundary Conditions", transform=ax_leg.transAxes,
-            fontsize=14, fontweight="bold", color="#0f172a", ha="center", va="top")
-ax_leg.axhline = lambda *a, **k: None  # suppress
-
-bc_entries = [
-    (C_INLET,  "Inlet  (left face)",
-     [("U", "fixedValue  (1.0, 0, 0) m/s"),
-      ("p", "zeroGradient"),
-      ("k", "fixedValue  1×10⁻⁵ m²/s²"),
-      ("ω", "fixedValue"),
-      ("ν̃", "fixedValue  0")]),
-    (C_OUTLET, "Outlet  (right face)",
-     [("U", "zeroGradient"),
-      ("p", "zeroGradient"),
-      ("k", "inletOutlet"),
-      ("ω", "inletOutlet"),
-      ("ν̃", "inletOutlet")]),
-    (C_CYL,    "Cylinder  (wall)",
-     [("U", "noSlip"),
-      ("p", "fixedFluxExtrapolatedPressure"),
-      ("k", "kqRWallFunction"),
-      ("ω", "omegaWallFunction"),
-      ("ν̃", "nutUSpaldingWallFunction")]),
-    ("#7f8c8d", "Top/Bottom  (wall)",
-     [("U", "noSlip"),
-      ("p", "zeroGradient"),
-      ("k/ω", "wall functions")]),
-    (C_EMPTY,  "Front/Back  (empty)",
-     [("all", "empty — 2D extruded case;\n       no flux across z faces")]),
+# patch legend as a small inset in top-left panel
+legend_items = [
+    (C_INLET,  "Inlet"),
+    (C_OUTLET, "Outlet"),
+    (C_CYL,    "Cylinder wall"),
+    (C_MESH,   "Internal mesh"),
 ]
-
-y = 0.955
-for colour, name, fields in bc_entries:
-    # colour swatch + patch name
-    swatch = mpatches.FancyBboxPatch(
-        (0.02, y - 0.022), 0.06, 0.022,
-        boxstyle="round,pad=0.002",
-        facecolor=colour, edgecolor="#555", linewidth=0.8,
-        transform=ax_leg.transAxes, clip_on=False)
-    ax_leg.add_patch(swatch)
-    ax_leg.text(0.11, y - 0.008, name, transform=ax_leg.transAxes,
-                fontsize=11, fontweight="bold", color="#1e293b", va="center")
-    y -= 0.032
-    for field, val in fields:
-        ax_leg.text(0.06, y, f"{field:<4}  {val}", transform=ax_leg.transAxes,
-                    fontsize=9, color="#374151", va="top", fontfamily="monospace")
-        y -= 0.028 if "\n" not in val else 0.042
-    y -= 0.012
-    # divider
-    ax_leg.plot([0.03, 0.97], [y + 0.006, y + 0.006], color="#e2e8f0",
-                linewidth=0.8, transform=ax_leg.transAxes, clip_on=False)
-
-# ── stats box ─────────────────────────────────────────────────────────────────
-stats_y = y - 0.01
-stats = [
-    ("Mesh", [
-        ("Cells",        "14 860"),
-        ("Faces",        "59 637"),
-        ("Points",       "30 114"),
-        ("Max non-orth", "44.2°"),
-        ("Avg non-orth", "6.9°"),
-        ("checkMesh",    "OK ✓"),
-    ]),
-    ("Flow", [
-        ("Re",           "3 900"),
-        ("D",            "0.001 m"),
-        ("U∞",           "1.0 m/s"),
-        ("ν",            "2.564×10⁻⁷ m²/s"),
-        ("St (expected)","≈ 0.21"),
-        ("f_shed (est)", "≈ 210 Hz"),
-    ]),
-    ("Solver", [
-        ("Solver",  "incompressibleFluid"),
-        ("Model",   "SA-DDES"),
-        ("Time",    "Euler transient"),
-        ("Δt",      "5×10⁻⁵ s"),
-        ("t_end",   "0.08 s  (~10 cycles)"),
-        ("Frames",  "~160"),
-    ]),
-]
-
-for section, rows in stats:
-    ax_leg.text(0.04, stats_y, section, transform=ax_leg.transAxes,
-                fontsize=10, fontweight="bold", color="#1e293b")
-    stats_y -= 0.025
-    for k, v in rows:
-        ax_leg.text(0.06, stats_y, f"{k:<16}{v}", transform=ax_leg.transAxes,
-                    fontsize=8.5, color="#374151", fontfamily="monospace")
-        stats_y -= 0.022
-    stats_y -= 0.010
+handles = [plt.Rectangle((0,0),1,1, fc=c, ec="#555", lw=0.6) for c, _ in legend_items]
+labels  = [l for _, l in legend_items]
+ax_iso.legend(handles, labels, loc="lower right", fontsize=9,
+              framealpha=0.9, edgecolor="#cbd5e1", fancybox=True)
 
 fig.suptitle("Cylinder in Cross-flow  ·  DDES at Re = 3 900  ·  OpenFOAM 13",
              fontsize=15, fontweight="bold", color="#0f172a", y=0.995)
